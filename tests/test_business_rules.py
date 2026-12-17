@@ -379,9 +379,9 @@ def test_gemini_extraction_validation_and_api_failure_fallback(monkeypatch):
 
     good_client = SimpleNamespace(models=GoodModels())
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
-    monkeypatch.setenv("GEMINI_MODEL", "gemini-2.5-flash")
+    monkeypatch.setenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     parsed_ai = extract_message(msg, use_ai=True, client=good_client)
-    assert parsed_ai.extraction_source == "gemini:gemini-2.5-flash"
+    assert parsed_ai.extraction_source == "gemini:gemini-3.5-flash-lite"
     assert parsed_ai.items[0].product == PRODUCT_RED_VELVET
     assert parsed_ai.items[0].eggless is True
     # Deterministic pricing always overrides any hallucinated/injected price

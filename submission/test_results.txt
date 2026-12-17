@@ -29,4 +29,4 @@ tests/test_business_rules.py::test_capacity_conflict_details_before_after_and_su
 tests/test_ui_apptest.py::test_apptest_navigation_across_all_7_pages PASSED [ 95%]
 tests/test_ui_apptest.py::test_apptest_orders_search_replies_handled_and_add_messages_workflow PASSED [100%]
 
-============================= 21 passed in 5.68s ==============================
+============================= 21 passed in 4.24s ==============================

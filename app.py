@@ -987,7 +987,7 @@ def main() -> None:
     _init_session_state()
 
     gemini_configured = bool(os.getenv("GEMINI_API_KEY", "").strip())
-    gemini_model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    gemini_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
 
     with st.sidebar:
         st.markdown("### 🧁 Meera's Bakery OS")

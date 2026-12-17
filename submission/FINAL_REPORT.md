@@ -52,7 +52,7 @@ Default scheduling assumption: all items are baked on their requested fulfilment
 - Modifications replace quantities; duplicates & inactive orders excluded from revenue and baking; refunds preserved on cancelled paid orders.
 
 ## 8. Test Results
-21 passed in pytest -v (19 unit/integration + 2 Streamlit AppTest UI suites).
+21 passed in 4.24s (pytest -v: 19 unit/integration + 2 Streamlit AppTest UI suites); live gemini-3.5-flash-lite extraction verified separately.
 
 ## 9. How to Process Future Messages
 1. Launch `python -m streamlit run app.py`.
