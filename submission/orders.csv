@@ -1,0 +1,8 @@
+Order ID,Customer,Items,Requested Date,Requested Time,Fulfilment Type,Delivery Location,Status,24h Notice Verified,Notes,Source Messages
+ORD-001,Anjali,1 kg Chocolate truffle cake,2026-12-17,evening,pickup,,Cancelled,No (Confirm time),Provisional: exact fulfilment time unknown; full 24-hour notice cannot be verified.,"MSG-001, MSG-009"
+ORD-002,Rohit,"0.5 kg Red velvet cake (Eggless), 12 Cupcake",2026-12-18,Unknown,delivery,HSR,Accepted,Yes,,"MSG-002, MSG-006"
+ORD-003,Farhan,,,Unknown,,,Needs clarification,No (Confirm time),"Repeat order requested ('Same as last time pls'), but no prior order history exists. Do not invent items.",MSG-003
+ORD-004,Kavya,"2 kg Chocolate truffle cake, 12 Brownie",2026-12-17,Unknown,delivery,Jayanagar 4th block,Accepted,No (Confirm time),Provisional: exact fulfilment time unknown; full 24-hour notice cannot be verified.,"MSG-004, MSG-012"
+ORD-005,Imran,1.5 kg Red velvet cake,2026-12-17,Unknown,pickup,,Accepted,No (Confirm time),Provisional: exact fulfilment time unknown; full 24-hour notice cannot be verified.,MSG-007
+ORD-006,Divya,"3 Cookie jar, 1E+1 Cupcake",2026-12-19,Unknown,delivery,Koramangala,Accepted,Yes,,MSG-008
+ORD-007,Kiran,1 kg Chocolate truffle cake,2026-12-16,19:00,delivery,,Rejected,No (Confirm time),Rejected: same-day orders do not meet the 24-hour notice requirement.,MSG-010

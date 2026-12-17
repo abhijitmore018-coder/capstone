@@ -1,0 +1,86 @@
+[
+  {
+    "message_id": "MSG-001",
+    "received_date": "2026-12-16",
+    "received_time": "09:02",
+    "customer": "Anjali",
+    "original_text": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!"
+  },
+  {
+    "message_id": "MSG-002",
+    "received_date": "2026-12-16",
+    "received_time": "09:15",
+    "customer": "Rohit",
+    "original_text": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri"
+  },
+  {
+    "message_id": "MSG-003",
+    "received_date": "2026-12-16",
+    "received_time": "09:40",
+    "customer": "Farhan",
+    "original_text": "Same as last time pls"
+  },
+  {
+    "message_id": "MSG-004",
+    "received_date": "2026-12-16",
+    "received_time": "10:05",
+    "customer": "Kavya",
+    "original_text": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies"
+  },
+  {
+    "message_id": "MSG-005",
+    "received_date": "2026-12-16",
+    "received_time": "10:30",
+    "customer": "Sneha",
+    "original_text": "Do you do gluten free?"
+  },
+  {
+    "message_id": "MSG-006",
+    "received_date": "2026-12-16",
+    "received_time": "11:10",
+    "customer": "Rohit",
+    "original_text": "sorry make the cupcakes 12 not 6"
+  },
+  {
+    "message_id": "MSG-007",
+    "received_date": "2026-12-16",
+    "received_time": "11:45",
+    "customer": "Imran",
+    "original_text": "one and a half kg red velvet, tomorrow, pickup"
+  },
+  {
+    "message_id": "MSG-008",
+    "received_date": "2026-12-16",
+    "received_time": "12:20",
+    "customer": "Divya",
+    "original_text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+  },
+  {
+    "message_id": "MSG-009",
+    "received_date": "2026-12-16",
+    "received_time": "13:05",
+    "customer": "Anjali",
+    "original_text": "Meera cancel my order please, plans changed"
+  },
+  {
+    "message_id": "MSG-010",
+    "received_date": "2026-12-16",
+    "received_time": "14:30",
+    "customer": "Kiran",
+    "original_text": "1 kg chocolate cake today 7pm deliver possible?"
+  },
+  {
+    "message_id": "MSG-011",
+    "received_date": "2026-12-16",
+    "received_time": "15:00",
+    "customer": "Divya",
+    "original_text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+  },
+  {
+    "message_id": "MSG-012",
+    "received_date": "2026-12-16",
+    "received_time": "16:10",
+    "customer": "Kavya",
+    "original_text": "Paid 1000 advance on GPay"
+  }
+]

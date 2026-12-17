@@ -1,0 +1,5 @@
+Order ID,Customer,Product Subtotal (INR),Discount (INR),Discounted Subtotal (INR),Delivery Fee (INR),Final Bill (INR),Verified Payments (INR),Customer-Reported Payments (INR),Paid Amount (INR),Outstanding Balance (INR)
+ORD-002,Rohit,1065.00,0.00,1065.00,80.00,1145.00,0.00,0.00,0.00,1145.00
+ORD-004,Kavya,2320.00,232.00,2088.00,0.00,2088.00,0.00,1000.00,1000.00,1088.00
+ORD-005,Imran,1425.00,0.00,1425.00,0.00,1425.00,0.00,0.00,0.00,1425.00
+ORD-006,Divya,1520.00,0.00,1520.00,0.00,1520.00,0.00,0.00,0.00,1520.00

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+.venv/
+venv/
+data/state.json
+data/messages_history.json
+Meera_Bakery_OS_Final_Submission.zip
+*.log

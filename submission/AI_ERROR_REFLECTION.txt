@@ -1,0 +1,2 @@
+Where did the AI go wrong, and how did I catch it?
+Early in development, the AI-written regex splitter in bakery/parser.py split decimal cake weights like "0.75 kg" on the period and used a greedy \w+ modifier pattern that captured "6" instead of "12" in "make the cupcakes 12 not 6", which was caught immediately by running pytest on the 0.75 kg boundary and 12-message end-to-end tests and fixed with a non-decimal clause regex and [a-z]+ modifier pattern.

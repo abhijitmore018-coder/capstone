@@ -1,0 +1,32 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\morea\OneDrive\Desktop\capstone
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 21 items
+
+tests/test_business_rules.py::test_rule_1_case_insensitive_discount_on_items_only PASSED [  4%]
+tests/test_business_rules.py::test_rule_2_and_3_delivery_threshold_after_discount_and_free_pickup PASSED [  9%]
+tests/test_business_rules.py::test_rule_4_and_5_24_hour_notice_and_provisional_unknown_time PASSED [ 14%]
+tests/test_business_rules.py::test_rule_6_7_and_14_capacity_4kg_limit_and_no_silent_reschedule PASSED [ 19%]
+tests/test_business_rules.py::test_rule_8_cake_weights_must_be_positive_half_kg_multiples PASSED [ 23%]
+tests/test_business_rules.py::test_rule_9_cupcake_cheapest_box_combination PASSED [ 28%]
+tests/test_business_rules.py::test_rule_10_and_15_payment_after_bill_overpayment_and_cancelled_refund PASSED [ 33%]
+tests/test_business_rules.py::test_rule_11_12_13_end_to_end_sample_messages_and_deterministic_rebuild PASSED [ 38%]
+tests/test_business_rules.py::test_ambiguous_multi_order_modification_or_payment_flagged PASSED [ 42%]
+tests/test_business_rules.py::test_batch_reimport_idempotency_and_repeated_payment_amounts PASSED [ 47%]
+tests/test_business_rules.py::test_legitimate_future_order_with_same_items_not_discarded PASSED [ 52%]
+tests/test_business_rules.py::test_relative_date_uses_received_date_and_whatsapp_formats PASSED [ 57%]
+tests/test_business_rules.py::test_gemini_extraction_validation_and_api_failure_fallback PASSED [ 61%]
+tests/test_business_rules.py::test_reply_consolidation_and_handled_state_persistence PASSED [ 66%]
+tests/test_business_rules.py::test_required_financial_and_capacity_boundaries PASSED [ 71%]
+tests/test_business_rules.py::test_phase7_complete_pricing_validation_capacity_and_reliability PASSED [ 76%]
+tests/test_business_rules.py::test_phase6_all_8_baseline_replies_consolidated_and_no_duplicate_confirmation PASSED [ 80%]
+tests/test_business_rules.py::test_phase8_live_update_simulation_sequence_a_through_f PASSED [ 85%]
+tests/test_business_rules.py::test_capacity_conflict_details_before_after_and_submission_bundle PASSED [ 90%]
+tests/test_ui_apptest.py::test_apptest_navigation_across_all_7_pages PASSED [ 95%]
+tests/test_ui_apptest.py::test_apptest_orders_search_replies_handled_and_add_messages_workflow PASSED [100%]
+
+============================= 21 passed in 5.68s ==============================
